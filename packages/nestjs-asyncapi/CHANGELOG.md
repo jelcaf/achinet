@@ -1,5 +1,11 @@
 # @achinet/nestjs-async
 
+## 0.3.2
+
+### Patch Changes
+
+- 4be92a3: Update dependencies to address security advisories (dompurify, engine.io, ws, fast-xml-parser, ajv and others). No API changes.
+
 ## 0.3.1
 
 ### Patch Changes
