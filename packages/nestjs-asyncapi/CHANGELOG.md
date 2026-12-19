@@ -1,5 +1,11 @@
 # @achinet/nestjs-async
 
+## 0.3.3
+
+### Patch Changes
+
+- dbe5e14: Update dependencies to address security advisories (tar, glob, minimatch, semver). No API changes.
+
 ## 0.3.2
 
 ### Patch Changes
